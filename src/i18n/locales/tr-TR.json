@@ -4,8 +4,8 @@
     "critical_error": {
       "copied": "Kopyalandı",
       "copy": "Ayrıntıları kopyala",
-      "leave_setup": "Bu ön ayardan önceki hâline dön",
-      "message": "Yeniden yüklemek genellikle sorunu çözer ve hiçbir şeyi silmez.",
+      "leave_setup": "Özel ön ayarı kaldır",
+      "message": "Sayfayı yeniden yüklemeyi deneyin. Sorun çözülmezse ekibe bir rapor gönderin, biz ilgilenelim.",
       "reload": "Yeniden yükle",
       "report": "Hata raporu gönder",
       "report_failed": "Rapor gönderilemedi. Bağlantınızı kontrol edin veya ayrıntıları kopyalayıp bizimle paylaşın.",
@@ -120,12 +120,12 @@
           "time": "Günün saati"
         },
         "slots": {
-          "afternoon": "Öğleden sonra, 12.00'den itibaren",
+          "afternoon": "Öğleden sonra (12.00-18.00)",
           "dark": "Koyu",
-          "evening": "Akşam, 18.00'den itibaren",
+          "evening": "Akşam (18.00-22.00)",
           "light": "Açık",
-          "morning": "Sabah, 05.00'ten itibaren",
-          "night": "Gece, 22.00'den itibaren"
+          "morning": "Sabah (05.00-12.00)",
+          "night": "Gece (22.00-05.00)"
         },
         "title": "Fotoğraf seçme ölçütü"
       },
@@ -538,7 +538,7 @@
         "afternoon": "Öğleden sonra",
         "evening": "Akşam",
         "morning": "Sabah",
-        "night": "Gece, 22.00 ile 05.00 arası",
+        "night": "Gece (22.00-05.00)",
         "title": "Kendi karşılama mesajlarınız"
       },
       "name": "Karşılama için isim",
@@ -568,7 +568,7 @@
         "row": "Yatay",
         "title": "Yön"
       },
-      "title": "Grup"
+      "title": "Araç Grubu"
     },
     "widget": {
       "empty": "Araçları buraya bırakın"
@@ -915,7 +915,7 @@
   },
   "photo_arrows": {
     "settings": {
-      "about": "Az önce gördüğünüz bir fotoğrafa dönün",
+      "about": "Son fotoğraflara göz atın",
       "title": "Fotoğraf Okları"
     }
   },
@@ -1526,7 +1526,7 @@
       "title_unnamed": "Bu ön ayar kullanılsın mı?",
       "used": "“{name}” artık kullanılıyor",
       "used_unnamed": "Bu ön ayar artık kullanılıyor",
-      "went_back": "Sayfanız eski hâline döndü"
+      "went_back": "Ön ayar kaldırıldı"
     }
   },
   "share": {
@@ -1636,8 +1636,8 @@
         }
       },
       "recording": {
-        "description": "İstatistikler bu cihazda kalır",
-        "title": "İstatistik tut"
+        "description": "Yalnızca bu cihaza kaydedilir",
+        "title": "İstatistiklerimi kaydet"
       },
       "title": "İstatistikler"
     }
@@ -1881,16 +1881,16 @@
         "title": "Gezinme çubuğu artık butonlardan oluşuyor"
       },
       "page": {
-        "description": "Araç eklemek için sayfaya, bir aracı düzenlemek, kopyalamak veya silmek için araca sağ tıklayın.",
+        "description": "Boş alana sağ tıklayarak araç ekleyebilir, bir araca sağ tıklayarak onu düzenleyebilir, kopyalayabilir veya silebilirsiniz.",
         "title": "Herhangi bir yere sağ tıklayın"
       },
       "photo": {
-        "description": "Nerede çekildiğini görün veya saklamak için yıldıza basın. Fotoğrafların daha seyrek değişmesi için ayarlarda Arka Plan bölümünü açın.",
+        "description": "Fotoğrafın nerede çekildiği burada görünür. Arka planınız olarak saklamak için yıldıza basın. Fotoğrafların daha seyrek değişmesi için ayarlarda Arka Plan bölümünü açın.",
         "title": "Fotoğraf hakkında"
       },
       "progress": "{step}/{total}",
       "settings": {
-        "description": "Her şeyi buradan değiştirebilir, daha fazla araç, fotoğraf ve tema ekleyebilirsiniz.",
+        "description": "Sayfayı değiştirmek veya daha fazla araç, fotoğraf ve tema eklemek için buraya tıklayın.",
         "title": "Ayarlar ve daha fazlası"
       },
       "shortcuts": "Klavye kısayollarını görmek için {key} tuşuna basın.",
@@ -1899,7 +1899,7 @@
         "title": "Mue 8'e hoş geldiniz"
       },
       "widget": {
-        "description": "Saat, alıntı ve arama kutusu birer araçtır. Değiştirmek için araca çift tıklayın veya üzerindeki küçük tutamaçtan sürükleyin.",
+        "description": "Değiştirmek için araca çift tıklayın veya üzerindeki küçük tutamaçtan sürükleyin.",
         "title": "Buradaki her şey bir araç"
       }
     }
